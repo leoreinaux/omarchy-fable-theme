@@ -1,5 +1,7 @@
 # Fable · Omarchy 4
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/fable)
+
 A dark theme for Omarchy in honor of Claude Fable: a book of fables read by lantern light, in warm ink, parchment and clay.
 
 [![Fable on the Omarchy desktop](preview.png)](preview.png)

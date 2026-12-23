@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Argila: o laranja-terracota do Claude
+accent = "#d97757"
+# Brasa baixa
+selection = "#4a3528"
+# Grafite do lápis
+muted = "#8a7f72"
+
+# Tinta: a noite em que a história é contada
+background = "#1f1b18"
+dark_background = "#171412"
+darker_background = "#100e0c"
+lighter_background = "#3a322c"
+
+# Pergaminho
+foreground = "#f0e9dc"
+dark_foreground = "#a39886"
+light_foreground = "#d8cfbf"
+bright_foreground = "#fdf9f0"
+
+# Iluminuras: os pigmentos de um livro de fábulas
+red = "#d9594c"
+yellow = "#e5b567"
+orange = "#d97757"
+green = "#8fae7a"
+cyan = "#7fb8b0"
+blue = "#7d9cc4"
+magenta = "#b88bb5"
+brown = "#a67c52"
+
+# Os mesmos pigmentos à luz da lanterna
+bright_red = "#ee7f6f"
+bright_yellow = "#f5d28c"
+bright_green = "#b3cf9c"
+bright_cyan = "#a4d6ce"
+bright_blue = "#a6c0e2"
+bright_magenta = "#d4add1"
